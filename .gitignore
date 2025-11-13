@@ -1,0 +1,23 @@
+# Virtual env
+venv/
+venvapp/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Models, DBs and binaries
+*.h5
+*.model
+*.db
+*.sqlite3
+
+# Private data & uploads
+Uploaded_Resumes/
+*.pdf
+
+# Streamlit & logs
+.streamlit/
+*.log
